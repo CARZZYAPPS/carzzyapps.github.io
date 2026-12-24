@@ -1,202 +1,75 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Not Found | Carzzy Apps</title>
-
-    <meta name="description" content="The page you requested could not be found. Explore Carzzy Apps for free browser games and useful tools.">
-    <meta name="keywords" content="Carzzy Apps, page not found, browser games, online tools">
-    <meta name="author" content="Carzzy Apps">
-    <meta name="robots" content="noindex, follow">
-    <meta name="theme-color" content="#0a0a0a">
-    <meta name="color-scheme" content="dark">
-    <meta name="application-name" content="Carzzy Apps">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Carzzy Apps">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Page Not Found | Carzzy Apps">
-    <meta property="og:description" content="The page you requested could not be found. Explore Carzzy Apps for free browser games and useful tools.">
-    <meta property="og:url" content="https://www.carzzyapps.com/404.html">
-    <meta property="og:image" content="https://www.carzzyapps.com/Carzzy%20Apps%20Logo.png">
-    <meta property="og:image:alt" content="Carzzy Apps logo">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Page Not Found | Carzzy Apps">
-    <meta name="twitter:description" content="The page you requested could not be found. Explore Carzzy Apps for free browser games and useful tools.">
-    <meta name="twitter:image" content="https://www.carzzyapps.com/Carzzy%20Apps%20Logo.png">
-    <meta name="twitter:image:alt" content="Carzzy Apps logo">
-    <link rel="canonical" href="https://www.carzzyapps.com/404.html">
-
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-
-    <script>
-        // Lazer Arcade moved to its own standalone site — forward any /arcade/* deep link there.
-        (function () {
-            var p = location.pathname;
-            if (p === "/arcade" || p.indexOf("/arcade/") === 0) {
-                location.replace("https://ewieds.github.io" + p + location.search + location.hash);
-            }
-        })();
-    </script>
-    <style>
-        :root {
-            --primary: #00d1b2;
-            --bg: #0a0a0a;
-            --surface: #1a1a1a;
-            --text-secondary: #888;
-        }
-
-        * {
-            box-sizing: border-box;
-
-        }
-
-        body {
-            /* Radial gradient adds depth compared to a flat color */
-            background: radial-gradient(circle at center, var(--surface) 0%, var(--bg) 90%);
-            margin: 0;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-family: 'Inter', sans-serif;
-            color: white;
-            overflow: hidden;
-            text-align: center;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-
-
-        .container {
-            margin-top: 150px;
-            padding: 2rem;
-            max-width: 400px;
-            animation: fadeIn 1.2s ease-out;
-        }
-
-        h1 {
-            color: var(--primary);
-            font-size: 9rem;
-            margin: -20px;
-            text-shadow: 0 0 20px rgba(0, 209, 178, 0.4);
-            animation: pulseText 3s ease-in-out infinite;
-        }
-
-        h2 {
-            color: var(--text-secondary);
-            font-size: 3rem;
-            margin: 0px;
-            margin-bottom: 2rem;
-        }
-
-        p {
-            font-weight: bold;
-            font-size: 1.2rem;
-            margin-bottom: 3rem;
-            color: var(--primary);
-        }
-
-        /* Styled button with transitions and hover effects */
-
-        .btn {
-            background-color: transparent;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-            padding: 1.2rem 2.5rem;
-            border-radius: 100px;
-            font-size: 0.9rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            cursor: pointer;
-            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            text-decoration: none;
-            display: inline-block;
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-        }
-
-
-        .btn:hover {
-            background-color: var(--primary);
-            color: var(--bg);
-            box-shadow: 0 0 30px rgba(0, 209, 178, 0.6);
-            transform: translateY(-3px);
-        }
-
-        .btn:active {
-            transform: translateY(0);
-        }
-
-        /* Keyframe Animations */
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes pulseText {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.8;
-            }
-        }
-
-        /* Subtle background particle effect (simulated with CSS) */
-        body::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: radial-gradient(var(--primary) 1px, transparent 1px);
-            background-size: 50px 50px;
-            opacity: 0.05;
-            z-index: -1;
-        }
-
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carzzy Apps Has Moved | carzzyapps.com</title>
+  <link rel="canonical" href="https://www.carzzyapps.com">
+  <link rel="icon" href="https://www.carzzyapps.com/favicon.ico">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --card: #121212;
+      --border: #222222;
+      --accent: #00d1b2;
+      --accent-hover: #00b89c;
+      --text: #cccccc;
+      --heading: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 420px;
+      width: 100%;
+      padding: 2.25rem 2rem;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+    }
+    h1 {
+      color: var(--heading);
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.6rem;
+    }
+    p {
+      color: var(--text);
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-bottom: 1.5rem;
+    }
+    a.btn-primary {
+      display: block;
+      background-color: var(--accent);
+      color: #0a0a0a;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.9rem 1.25rem;
+      border-radius: 10px;
+      transition: background-color 0.15s ease;
+    }
+    a.btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+  </style>
 </head>
-
 <body>
-{% include navbar.html %}
-
-<script src="/nav-bar.js"></script>
-
-    <div class="container">
-
-        <samp>
-            <h1>404</h1>
-            <h2>NOT FOUND</h2>
-        </samp>
-
-        <p>Sorry, we could not find the resource you were looking for.</p>
-
-        <a href="https://carzzyapps.github.io/" class="btn">
-            View Our Other Games
-        </a>
-
-    </div>
-
-
+  <main class="card">
+    <h1>Carzzy Apps Has Moved</h1>
+    <p>Visit our new home at <strong>carzzyapps.com</strong>.</p>
+    <a class="btn-primary" href="https://www.carzzyapps.com/">Go to carzzyapps.com <svg width="1em" height="1em" viewBox="0 0 16 16" aria-hidden="true" focusable="false" style="vertical-align:-0.125em" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </main>
 </body>
-
 </html>
